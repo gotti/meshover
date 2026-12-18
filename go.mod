@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/docker/docker v25.0.18+incompatible
-	github.com/envoyproxy/protoc-gen-validate v1.3.3
+	github.com/envoyproxy/protoc-gen-validate v1.3.4
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
 	github.com/vishvananda/netlink v1.3.1
